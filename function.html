@@ -1,0 +1,32 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>Welcom to Javascript</h1>
+        <script>
+            function sumOfThreenumber() {
+                let w,x,y,z;
+                w = 2;
+                x = 9;
+                y = 4;
+                z = w + x + y ;
+                return z;
+            }
+               let sum= sumOfThreenumber();
+               document.write("The sum of w and x and y is " + sum +"<br>");
+               let oddOrEven =function (number) {
+                if (number % 2 == 0) {
+               document.write(number + "is an even number ");
+                }
+                else {
+                    document.write(number + "is an odd number");
+
+                }
+                
+               }
+               let number = prompt("Enter the number:");
+               oddOrEven(number);
+        </script>
+    </body>
+</html>
